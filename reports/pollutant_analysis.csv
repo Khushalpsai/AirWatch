@@ -1,0 +1,8 @@
+pollutant_id,total_records,available_values,missing_values
+CO,570,546,24
+NH3,570,487,83
+NO2,570,535,35
+OZONE,570,539,31
+PM10,570,530,40
+PM2.5,570,533,37
+SO2,570,512,58
